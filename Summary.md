@@ -1,11 +1,11 @@
-#  Summary: Attention Is All You Need (Vaswani et al., 2017)
+Summary: Attention Is All You Need (Vaswani et al., 2017)
 
-##  Key Idea
+ Key Idea
 The paper introduces the **Transformer architecture**, a deep learning model that relies entirely on **self-attention mechanisms**—without recurrent or convolutional layers—for sequence modeling tasks like machine translation.
 
 ---
 
-##  Main Contributions
+ Main Contributions
 - Introduced the **Transformer model**, removing RNNs and CNNs from sequence-to-sequence learning.
 - Proposed the **Scaled Dot-Product Attention** mechanism for efficient computation.
 - Developed **Multi-Head Attention** to capture information from different representation subspaces.
@@ -15,7 +15,7 @@ The paper introduces the **Transformer architecture**, a deep learning model tha
 
 ---
 
-##  Transformer Architecture Overview
+ Transformer Architecture Overview
 1. **Encoder**: A stack of identical layers (multi-head self-attention + feed-forward networks).
 2. **Decoder**: Similar stack, with additional encoder-decoder attention to attend to encoder outputs.
 3. **Attention Layers**:
@@ -25,7 +25,7 @@ The paper introduces the **Transformer architecture**, a deep learning model tha
 
 ---
 
-## Key Equations
+Key Equations
 - **Scaled Dot-Product Attention**:  
   \[
   \text{Attention}(Q,K,V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
@@ -49,7 +49,7 @@ The paper introduces the **Transformer architecture**, a deep learning model tha
 
 ---
 
-##  My Takeaways
+ My Takeaways
 - Attention is not just an add-on—it can fully replace recurrence and convolution.
 - Multi-head attention helps capture richer relationships in sequences.
 - The Transformer is both **simpler** and **more powerful** than older sequence models.
