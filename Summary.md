@@ -36,7 +36,7 @@ Key Equations
 
 ---
 
-##  Results
+Results
 - Outperformed existing RNN-based models on translation benchmarks.
 - Reduced training time significantly due to parallelism.
 - Established Transformers as the new standard for NLP tasks.
